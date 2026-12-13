@@ -1,0 +1,6 @@
+https://ermfomefomer.ru/
+https://www.youtube.com/
+https://one.google.com/?g1_landing_page=1
+http://192.168.1.1
+https://httpbin.org/status/200
+https://httpbin.org/status/500
