@@ -31,3 +31,11 @@ dist/
 # Системные файлы ОС
 .DS_Store
 Thumbs.db
+
+# Local mentoring notes
+/MENTOR_RULES.md
+/chat_export.md
+/ROADMAP.md
+/PROGRESS.md
+/INTERVIEW_QUESTIONS.md
+/KNOWLEDGE_GAPS.md
